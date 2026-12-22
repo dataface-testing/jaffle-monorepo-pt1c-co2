@@ -13,3 +13,18 @@ dbt build --profiles-dir .
 ```
 
 `dbt build` writes `jaffle_games.duckdb` next to this file.
+
+## dbt Charts
+
+The boards in `charts/` read committed CSV exports of the dbt marts. This
+lets dbt Charts Cloud render the project even though the dbt profile uses a
+local DuckDB database. To refresh the board data after changing seeds or
+models, run these commands from this directory:
+
+```sh
+dbt seed --profiles-dir .
+dbt run --profiles-dir .
+python export_charts_data.py
+```
+
+Run `dct serve` here to preview the boards locally.

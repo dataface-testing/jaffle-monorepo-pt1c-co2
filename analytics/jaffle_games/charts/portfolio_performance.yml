@@ -1,0 +1,60 @@
+title: Portfolio Performance
+source: marts
+notes: Monthly studio KPIs and current month performance across the game portfolio.
+
+queries:
+  studio_monthly:
+    sql: |
+      SELECT activity_month, studio_net_revenue_usd, monthly_active_players, sessions
+      FROM mart_studio_kpis
+      ORDER BY activity_month
+    formats:
+      studio_net_revenue_usd: currency
+  latest_portfolio:
+    sql: |
+      SELECT activity_month, studio_net_revenue_usd, monthly_active_players
+      FROM mart_studio_kpis
+      ORDER BY activity_month DESC
+      LIMIT 1
+    formats:
+      studio_net_revenue_usd: currency
+  latest_title_performance:
+    sql: |
+      SELECT title_name, net_revenue_usd, monthly_active_players, avg_review_rating
+      FROM mart_title_performance
+      WHERE activity_month = (SELECT MAX(activity_month) FROM mart_title_performance)
+      ORDER BY net_revenue_usd DESC
+    formats:
+      net_revenue_usd: currency
+      avg_review_rating: rating
+
+charts:
+  net_revenue_kpi:
+    type: kpi
+    query: latest_portfolio
+    value: studio_net_revenue_usd
+    label: Studio net revenue
+  active_players_kpi:
+    type: kpi
+    query: latest_portfolio
+    value: monthly_active_players
+    label: Monthly active players
+  revenue_trend:
+    type: line
+    query: studio_monthly
+    title: Studio Net Revenue by Month
+    x: activity_month
+    y: studio_net_revenue_usd
+  title_revenue:
+    type: bar
+    query: latest_title_performance
+    title: Net Revenue by Title
+    x: title_name
+    y: net_revenue_usd
+
+rows:
+  - cols:
+      - net_revenue_kpi
+      - active_players_kpi
+  - revenue_trend
+  - title_revenue

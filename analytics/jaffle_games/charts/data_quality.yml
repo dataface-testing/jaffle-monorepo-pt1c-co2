@@ -1,0 +1,31 @@
+title: Data Quality
+source: marts
+notes: Staging rule impacts and row drops across source feeds.
+
+queries:
+  quality_rules:
+    sql: |
+      SELECT source_feed, rule_name, rule_action, rows_affected, rows_dropped,
+             share_of_feed, raw_rows, staged_rows
+      FROM mart_data_quality
+      ORDER BY rows_affected DESC, source_feed, rule_name
+    formats:
+      share_of_feed: percent
+  total_rows_dropped:
+    sql: |
+      SELECT SUM(rows_dropped) AS rows_dropped
+      FROM mart_data_quality
+
+charts:
+  rows_dropped:
+    type: kpi
+    query: total_rows_dropped
+    value: rows_dropped
+    label: Rows Dropped
+  rule_impacts:
+    type: table
+    query: quality_rules
+
+rows:
+  - rows_dropped
+  - rule_impacts

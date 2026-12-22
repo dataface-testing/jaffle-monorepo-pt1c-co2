@@ -1,0 +1,34 @@
+title: Live Operations
+source: marts
+notes: Release quality, engagement changes and regressions across live titles.
+
+queries:
+  release_impact:
+    sql: |
+      SELECT released_date, title_name, app_version, release_type,
+             crash_rate_delta, avg_minutes_delta, active_players_delta,
+             dev_days_variance_pct, regressed_release
+      FROM mart_live_ops_health
+      ORDER BY released_date DESC, title_name
+    formats:
+      crash_rate_delta: percentage_points_delta
+      dev_days_variance_pct: percent
+  release_regressions:
+    sql: |
+      SELECT COUNT(*) AS regressed_releases
+      FROM mart_live_ops_health
+      WHERE regressed_release
+
+charts:
+  regressions:
+    type: kpi
+    query: release_regressions
+    value: regressed_releases
+    label: Regressed Releases
+  impact:
+    type: table
+    query: release_impact
+
+rows:
+  - regressions
+  - impact

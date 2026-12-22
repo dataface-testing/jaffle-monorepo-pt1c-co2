@@ -1,0 +1,39 @@
+title: Player Experience
+source: marts
+notes: Cohort retention and player leaderboard standings.
+
+queries:
+  retention_by_week:
+    sql: |
+      SELECT acquisition_channel, week_offset, AVG(retention_rate) AS retention_rate
+      FROM mart_player_retention
+      WHERE is_observable
+      GROUP BY acquisition_channel, week_offset
+      ORDER BY week_offset, acquisition_channel
+    formats:
+      retention_rate: percent
+  top_standings:
+    sql: |
+      SELECT title_id, leaderboard_id, player_id, best_score, rank_in_leaderboard,
+             percentile_in_leaderboard
+      FROM mart_player_leaderboard
+      WHERE rank_in_leaderboard <= 10
+      ORDER BY title_id, leaderboard_id, rank_in_leaderboard
+    formats:
+      percentile_in_leaderboard: percent
+
+charts:
+  retention:
+    type: line
+    query: retention_by_week
+    title: Retention by Cohort Age
+    x: week_offset
+    y: retention_rate
+    color: acquisition_channel
+  leaderboard:
+    type: table
+    query: top_standings
+
+rows:
+  - retention
+  - leaderboard

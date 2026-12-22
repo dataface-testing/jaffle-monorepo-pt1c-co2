@@ -1,0 +1,61 @@
+title: Monetization
+source: marts
+notes: Revenue, purchase category mix and refunds across the portfolio.
+
+queries:
+  monthly_revenue:
+    sql: |
+      SELECT activity_month,
+             SUM(studio_net_revenue_usd) AS studio_net_revenue_usd,
+             SUM(net_revenue_usd) AS net_revenue_usd
+      FROM mart_monetization
+      GROUP BY activity_month
+      ORDER BY activity_month
+    formats:
+      studio_net_revenue_usd: currency
+      net_revenue_usd: currency
+  latest_categories:
+    sql: |
+      SELECT purchase_category,
+             SUM(studio_net_revenue_usd) AS studio_net_revenue_usd
+      FROM mart_monetization
+      WHERE activity_month = (SELECT MAX(activity_month) FROM mart_monetization)
+      GROUP BY purchase_category
+      ORDER BY studio_net_revenue_usd DESC
+    formats:
+      studio_net_revenue_usd: currency
+  latest_title_revenue:
+    sql: |
+      SELECT title_name,
+             SUM(studio_net_revenue_usd) AS studio_net_revenue_usd,
+             SUM(paying_players) AS paying_players,
+             SUM(refund_count) AS refund_count,
+             SUM(purchase_count) AS purchase_count
+      FROM mart_monetization
+      WHERE activity_month = (SELECT MAX(activity_month) FROM mart_monetization)
+      GROUP BY title_name
+      ORDER BY studio_net_revenue_usd DESC
+    formats:
+      studio_net_revenue_usd: currency
+
+charts:
+  revenue_trend:
+    type: line
+    query: monthly_revenue
+    title: Studio Net Revenue by Month
+    x: activity_month
+    y: studio_net_revenue_usd
+  category_mix:
+    type: bar
+    query: latest_categories
+    title: Net Revenue by Purchase Category
+    x: purchase_category
+    y: studio_net_revenue_usd
+  title_revenue:
+    type: table
+    query: latest_title_revenue
+
+rows:
+  - revenue_trend
+  - category_mix
+  - title_revenue

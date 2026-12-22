@@ -1,0 +1,96 @@
+title_id,title_name,monetization_model,lifecycle_stage,activity_month,monthly_active_players,sessions,valid_sessions,paying_players,review_count,sessions_per_active_player,avg_session_minutes,net_revenue_usd,studio_net_revenue_usd,arpu_usd,arppu_usd,payer_conversion_rate,avg_review_rating,map_mom_delta,net_revenue_mom_delta,has_sufficient_volume
+T006,Crumb Rally,premium,mature,2025-08-01,0,0,0,0,0,,,0.00,0.00,,,,,,,false
+T005,Griddle Royale,f2p,mature,2025-08-01,8,11,6,0,0,0.75,17.58,0.00,0.00,0.0,,0.0,,,,true
+T001,Jaffle Quest,premium,mature,2025-08-01,0,0,0,0,0,,,0.00,0.00,,,,,,,false
+T007,Marmalade Siege,f2p,mature,2025-08-01,2,2,1,0,0,0.5,6.73,0.00,0.00,0.0,,0.0,,,,false
+T002,Neon Cabinet,premium_plus_dlc,mature,2025-08-01,1,1,1,1,0,1.0,58.37,19.99,13.99,19.99,19.99,1.0,,,,false
+T003,Preserve,premium,sunset_candidate,2025-08-01,0,0,0,0,0,,,0.00,0.00,,,,,,,false
+T004,Toastlands,premium_plus_dlc,mature,2025-08-01,0,0,0,0,0,,,0.00,0.00,,,,,,,false
+T006,Crumb Rally,premium,mature,2025-09-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T005,Griddle Royale,f2p,mature,2025-09-01,11,25,25,2,0,2.27,36.04,22.98,16.08,2.09,11.49,0.1818,,3,22.98,true
+T001,Jaffle Quest,premium,mature,2025-09-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T007,Marmalade Siege,f2p,mature,2025-09-01,2,3,3,0,0,1.5,14.23,0.00,0.00,0.0,,0.0,,0,0.00,false
+T002,Neon Cabinet,premium_plus_dlc,mature,2025-09-01,0,0,0,0,0,,,0.00,0.00,,,,,-1,-19.99,false
+T003,Preserve,premium,sunset_candidate,2025-09-01,0,0,0,0,1,,,0.00,0.00,,,,1.0,0,0.00,false
+T004,Toastlands,premium_plus_dlc,mature,2025-09-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T006,Crumb Rally,premium,mature,2025-10-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T005,Griddle Royale,f2p,mature,2025-10-01,10,35,35,6,0,3.5,39.26,112.92,81.27,11.29,18.82,0.6,,-1,89.94,true
+T001,Jaffle Quest,premium,mature,2025-10-01,1,1,1,1,0,1.0,66.0,39.99,27.99,39.99,39.99,1.0,,1,39.99,false
+T007,Marmalade Siege,f2p,mature,2025-10-01,3,4,4,0,0,1.33,16.64,0.00,0.00,0.0,,0.0,,1,0.00,false
+T002,Neon Cabinet,premium_plus_dlc,mature,2025-10-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T003,Preserve,premium,sunset_candidate,2025-10-01,1,2,2,1,1,2.0,56.62,24.99,17.49,24.99,24.99,1.0,1.0,1,24.99,false
+T004,Toastlands,premium_plus_dlc,mature,2025-10-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T006,Crumb Rally,premium,mature,2025-11-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T005,Griddle Royale,f2p,mature,2025-11-01,20,46,46,4,0,2.3,35.19,50.96,41.06,2.55,12.74,0.2,,10,-61.96,true
+T001,Jaffle Quest,premium,mature,2025-11-01,1,2,2,0,0,2.0,49.38,0.00,0.00,0.0,,0.0,,0,-39.99,false
+T007,Marmalade Siege,f2p,mature,2025-11-01,2,2,2,0,0,1.0,13.68,0.00,0.00,0.0,,0.0,,-1,0.00,false
+T002,Neon Cabinet,premium_plus_dlc,mature,2025-11-01,2,2,2,2,0,1.0,36.0,39.98,27.98,19.99,19.99,1.0,,2,39.98,false
+T003,Preserve,premium,sunset_candidate,2025-11-01,1,2,2,0,0,2.0,50.25,0.00,0.00,0.0,,0.0,,0,-24.99,false
+T004,Toastlands,premium_plus_dlc,mature,2025-11-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T006,Crumb Rally,premium,mature,2025-12-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T005,Griddle Royale,f2p,mature,2025-12-01,18,50,50,0,2,2.78,36.99,0.00,0.00,0.0,,0.0,5.0,-2,-50.96,true
+T001,Jaffle Quest,premium,mature,2025-12-01,1,1,1,0,0,1.0,17.83,0.00,0.00,0.0,,0.0,,0,0.00,false
+T007,Marmalade Siege,f2p,mature,2025-12-01,4,4,4,0,0,1.0,17.66,0.00,0.00,0.0,,0.0,,2,0.00,false
+T002,Neon Cabinet,premium_plus_dlc,mature,2025-12-01,2,2,2,0,2,1.0,61.9,0.00,0.00,0.0,,0.0,4.0,0,-39.98,false
+T003,Preserve,premium,sunset_candidate,2025-12-01,2,2,2,1,0,1.0,27.13,24.99,17.49,12.49,24.99,0.5,,1,24.99,false
+T004,Toastlands,premium_plus_dlc,mature,2025-12-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T006,Crumb Rally,premium,mature,2026-01-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T005,Griddle Royale,f2p,mature,2026-01-01,12,19,19,4,2,1.58,31.24,77.94,59.04,6.5,19.48,0.3333,4.0,-6,77.94,true
+T001,Jaffle Quest,premium,mature,2026-01-01,1,1,1,1,2,1.0,62.2,54.98,38.48,54.98,54.98,1.0,4.5,0,54.98,false
+T007,Marmalade Siege,f2p,mature,2026-01-01,5,6,6,0,0,1.2,35.76,0.00,0.00,0.0,,0.0,,1,0.00,true
+T002,Neon Cabinet,premium_plus_dlc,mature,2026-01-01,2,2,2,1,1,1.0,48.48,19.99,13.99,9.99,19.99,0.5,3.0,0,19.99,false
+T003,Preserve,premium,sunset_candidate,2026-01-01,3,4,4,2,0,1.33,39.81,49.98,38.73,16.66,24.99,0.6667,,1,24.99,false
+T004,Toastlands,premium_plus_dlc,mature,2026-01-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T006,Crumb Rally,premium,mature,2026-02-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T005,Griddle Royale,f2p,mature,2026-02-01,11,16,16,6,1,1.45,32.57,119.91,93.06,10.9,19.98,0.5455,4.0,-1,41.97,true
+T001,Jaffle Quest,premium,mature,2026-02-01,2,3,3,0,2,1.5,67.1,0.00,0.00,0.0,,0.0,3.0,1,-54.98,false
+T007,Marmalade Siege,f2p,mature,2026-02-01,4,7,7,0,1,1.75,28.08,0.00,0.00,0.0,,0.0,4.0,-1,0.00,false
+T002,Neon Cabinet,premium_plus_dlc,mature,2026-02-01,0,0,0,0,0,,,0.00,0.00,,,,,-2,-19.99,false
+T003,Preserve,premium,sunset_candidate,2026-02-01,3,5,5,0,2,1.67,53.85,0.00,0.00,0.0,,0.0,3.0,0,-49.98,false
+T004,Toastlands,premium_plus_dlc,mature,2026-02-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T006,Crumb Rally,premium,mature,2026-03-01,0,0,0,0,2,,,0.00,0.00,,,,4.0,0,0.00,false
+T005,Griddle Royale,f2p,mature,2026-03-01,12,20,20,6,3,1.67,38.32,83.93,59.93,6.99,13.99,0.5,4.67,1,-35.98,true
+T001,Jaffle Quest,premium,mature,2026-03-01,2,2,2,3,2,1.0,85.46,119.97,83.97,59.98,39.99,1.5,4.5,0,119.97,false
+T007,Marmalade Siege,f2p,mature,2026-03-01,6,15,15,2,1,2.5,21.72,35.96,30.56,5.99,17.98,0.3333,4.0,2,35.96,true
+T002,Neon Cabinet,premium_plus_dlc,mature,2026-03-01,1,1,1,0,1,1.0,82.4,0.00,0.00,0.0,,0.0,4.0,1,0.00,false
+T003,Preserve,premium,sunset_candidate,2026-03-01,0,0,0,0,1,,,0.00,0.00,,,,2.0,-3,0.00,false
+T004,Toastlands,premium_plus_dlc,mature,2026-03-01,2,8,8,2,1,4.0,43.48,59.98,41.98,29.99,29.99,1.0,4.0,2,59.98,false
+T006,Crumb Rally,premium,mature,2026-04-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T005,Griddle Royale,f2p,mature,2026-04-01,10,16,16,8,4,1.6,42.86,94.91,73.91,9.49,11.86,0.8,3.25,-2,10.98,true
+T001,Jaffle Quest,premium,mature,2026-04-01,4,10,10,1,2,2.5,56.5,39.99,27.99,10.0,39.99,0.25,5.0,2,-79.98,false
+T007,Marmalade Siege,f2p,mature,2026-04-01,6,15,15,2,1,2.5,14.64,20.94,14.64,3.49,10.47,0.3333,5.0,0,-15.02,true
+T002,Neon Cabinet,premium_plus_dlc,mature,2026-04-01,3,4,4,3,0,1.33,52.61,49.97,34.97,16.66,16.66,1.0,,2,49.97,false
+T003,Preserve,premium,sunset_candidate,2026-04-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T004,Toastlands,premium_plus_dlc,mature,2026-04-01,2,3,3,0,0,1.5,49.18,0.00,0.00,0.0,,0.0,,0,-59.98,false
+T008,Batter Up!,f2p,launch_window,2026-05-01,0,0,0,0,0,,,0.00,0.00,,,,,,,false
+T006,Crumb Rally,premium,mature,2026-05-01,2,2,2,4,4,1.0,52.56,139.96,97.96,69.98,34.99,2.0,3.25,2,139.96,false
+T005,Griddle Royale,f2p,mature,2026-05-01,8,10,10,4,2,1.25,47.0,224.88,176.73,28.11,56.22,0.5,2.5,-2,129.97,true
+T001,Jaffle Quest,premium,mature,2026-05-01,2,3,3,0,1,1.5,42.43,0.00,0.00,0.0,,0.0,4.0,-2,-39.99,false
+T007,Marmalade Siege,f2p,mature,2026-05-01,9,14,14,2,1,1.56,24.68,5.99,5.09,0.67,3.0,0.2222,2.0,3,-14.95,true
+T002,Neon Cabinet,premium_plus_dlc,mature,2026-05-01,3,11,11,2,0,3.67,64.13,49.97,34.97,16.66,24.98,0.6667,,0,0.00,false
+T003,Preserve,premium,sunset_candidate,2026-05-01,0,0,0,0,1,,,0.00,0.00,,,,5.0,0,0.00,false
+T004,Toastlands,premium_plus_dlc,mature,2026-05-01,2,3,3,1,4,1.5,40.9,29.99,20.99,14.99,29.99,0.5,3.25,0,29.99,false
+T008,Batter Up!,f2p,launch_window,2026-06-01,2,3,3,0,0,1.5,17.84,0.00,0.00,0.0,,0.0,,2,0.00,false
+T006,Crumb Rally,premium,mature,2026-06-01,5,9,9,4,0,1.8,56.44,116.96,81.86,23.39,29.24,0.8,,3,-23.00,true
+T005,Griddle Royale,f2p,mature,2026-06-01,5,7,7,6,7,1.4,32.77,93.92,69.47,18.78,15.65,1.2,3.86,-3,-130.96,true
+T001,Jaffle Quest,premium,mature,2026-06-01,4,4,4,2,1,1.0,41.66,54.98,38.48,13.74,27.49,0.5,5.0,2,54.98,false
+T007,Marmalade Siege,f2p,mature,2026-06-01,9,19,19,2,4,2.11,22.03,28.97,24.62,3.22,14.48,0.2222,3.5,0,22.98,true
+T002,Neon Cabinet,premium_plus_dlc,mature,2026-06-01,7,14,14,2,0,2.0,60.78,39.98,27.98,5.71,19.99,0.2857,,4,-9.99,true
+T003,Preserve,premium,sunset_candidate,2026-06-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T004,Toastlands,premium_plus_dlc,mature,2026-06-01,3,5,5,1,2,1.67,46.9,29.99,20.99,10.0,29.99,0.3333,4.0,1,0.00,false
+T008,Batter Up!,f2p,launch_window,2026-07-01,2,2,2,0,11,1.0,17.48,0.00,0.00,0.0,,0.0,4.09,0,0.00,false
+T006,Crumb Rally,premium,mature,2026-07-01,10,39,39,4,1,3.9,52.6,139.96,97.96,14.0,34.99,0.4,3.0,5,23.00,true
+T005,Griddle Royale,f2p,mature,2026-07-01,6,7,7,5,4,1.17,37.07,98.93,74.18,16.49,19.79,0.8333,4.75,1,5.01,true
+T001,Jaffle Quest,premium,mature,2026-07-01,7,19,19,3,0,2.71,58.64,119.97,83.97,17.14,39.99,0.4286,,3,64.99,true
+T007,Marmalade Siege,f2p,mature,2026-07-01,11,20,20,5,4,1.82,16.01,73.89,59.94,6.72,14.78,0.4545,3.25,2,44.92,true
+T002,Neon Cabinet,premium_plus_dlc,mature,2026-07-01,5,8,8,2,2,1.6,51.01,29.98,20.98,6.0,14.99,0.4,3.5,-2,-10.00,true
+T003,Preserve,premium,sunset_candidate,2026-07-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T004,Toastlands,premium_plus_dlc,mature,2026-07-01,7,15,15,4,1,2.14,47.68,119.96,83.96,17.14,29.99,0.5714,4.0,4,89.97,true
+T008,Batter Up!,f2p,launch_window,2026-08-01,0,0,0,0,1,,,0.00,0.00,,,,3.0,-2,0.00,false
+T006,Crumb Rally,premium,mature,2026-08-01,6,10,10,5,1,1.67,42.9,94.94,66.44,15.82,18.99,0.8333,4.0,-4,-45.02,true
+T005,Griddle Royale,f2p,mature,2026-08-01,1,2,2,0,1,2.0,75.78,0.00,0.00,0.0,,0.0,5.0,-5,-98.93,false
+T001,Jaffle Quest,premium,mature,2026-08-01,3,6,6,1,0,2.0,60.04,14.99,10.49,5.0,14.99,0.3333,,-4,-104.98,false
+T007,Marmalade Siege,f2p,mature,2026-08-01,2,2,2,2,0,1.0,9.67,12.99,11.04,6.5,6.5,1.0,,-9,-60.90,false
+T002,Neon Cabinet,premium_plus_dlc,mature,2026-08-01,3,3,3,2,2,1.0,47.98,19.98,13.98,6.66,9.99,0.6667,3.5,-2,-10.00,false
+T003,Preserve,premium,sunset_candidate,2026-08-01,0,0,0,0,0,,,0.00,0.00,,,,,0,0.00,false
+T004,Toastlands,premium_plus_dlc,mature,2026-08-01,3,10,10,3,0,3.33,57.33,98.95,69.25,32.98,32.98,1.0,,-4,-21.01,false

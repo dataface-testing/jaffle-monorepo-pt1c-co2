@@ -1,0 +1,14 @@
+source_feed,staged_model,primary_staging_model,rule_name,rule_action,rows_affected,raw_rows,staged_rows,rows_dropped,loaded_at,share_of_feed
+raw_high_scores,stg_high_scores,stg_high_scores,Submission flagged for cheating,flagged,5,250,250,0,2026-08-05 06:00:00,0.02
+raw_high_scores,stg_high_scores,stg_high_scores,Submission never verified,flagged,34,250,250,0,2026-08-05 06:00:00,0.136
+raw_play_sessions,stg_play_sessions,stg_play_sessions,Country code normalized,repaired,15,604,601,3,2026-08-05 06:00:00,0.024834437086092714
+raw_play_sessions,stg_play_sessions,stg_play_sessions,Crash session with no end timestamp,flagged,4,604,601,3,2026-08-05 06:00:00,0.006622516556291391
+raw_play_sessions,stg_play_sessions,stg_play_sessions,Duplicate session_id,dropped,3,604,601,3,2026-08-05 06:00:00,0.004966887417218543
+raw_play_sessions,int_play_sessions_enriched,stg_play_sessions,Idle-duration outlier,flagged,2,604,601,3,2026-08-05 06:00:00,0.0033112582781456954
+raw_players,stg_players,stg_players,Acquisition channel normalized,repaired,2,120,120,0,2026-08-05 06:00:00,0.016666666666666666
+raw_players,stg_players,stg_players,Country code normalized,repaired,0,120,120,0,2026-08-05 06:00:00,0.0
+raw_releases,stg_releases,stg_releases,Whitespace trimmed on release notes,repaired,0,40,40,0,2026-08-05 06:00:00,0.0
+raw_titles,stg_titles,stg_titles,Whitespace trimmed on names and labels,repaired,0,8,8,0,2026-08-05 06:00:00,0.0
+raw_transactions,stg_transactions,stg_transactions,Blank sku_id normalized to NULL,converted,47,180,180,0,2026-08-05 06:00:00,0.2611111111111111
+raw_transactions,stg_transactions,stg_transactions,Local timestamp converted to UTC,converted,180,180,180,0,2026-08-05 06:00:00,1.0
+raw_transactions,int_transactions,stg_transactions,Refund stored as a positive amount,repaired,9,180,180,0,2026-08-05 06:00:00,0.05
